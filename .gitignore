@@ -1,0 +1,53 @@
+# Ignore IDE related files
+/.idea
+/.vs
+/.vscode
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore build directories
+/build
+/build*
+/build_vs
+/cmake-build-debug
+/cmake-build-release
+/cmake-build-relwithdebinfo
+/out
+/bin
+/dist
+
+# Visual Studio / MSVC build artifacts
+*.dir/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.idb
+*.lastbuildstate
+*.recipe
+
+# Ignore CMake user preset & settings files
+CMakeUserPresets.json
+CMakeSettings.json
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+cmake_install.cmake
+
+# Conan temporary files
+conan_host_profile
+conan_build_profile
+
+# OpenCode stuff
+/.opencode/plans
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
